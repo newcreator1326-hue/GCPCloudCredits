@@ -8,14 +8,16 @@ export function Hero() {
   return (
     <section className="relative w-full overflow-hidden bg-white">
       <CloudVisuals />
-      <div className="container mx-auto px-4 py-24 text-center sm:py-32">
+      <div className="container relative mx-auto px-4 py-24 text-center sm:py-32">
         <AnimateIn>
-          <h1 className="font-headline text-4xl font-black tracking-tight sm:text-6xl lg:text-7xl">
-            ₹30,000 GCP CREDIT — ONLY <span className="text-primary">₹199</span>
-          </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
-            Cloud account activated with billing enabled — 10 minute delivery
-          </p>
+          <div className="inline-block rounded-lg bg-background/80 p-6 shadow-lg backdrop-blur-sm">
+            <h1 className="font-headline text-4xl font-black tracking-tight sm:text-6xl lg:text-7xl">
+              ₹30,000 GCP CREDIT — ONLY <span className="text-primary">₹199</span>
+            </h1>
+            <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
+              Cloud account activated with billing enabled — 10 minute delivery
+            </p>
+          </div>
           <div className="mt-10">
             <CtaButton href={whatsappLink}>
               <MessageCircle size={24} />
