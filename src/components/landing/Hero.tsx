@@ -6,7 +6,7 @@ import { AnimateIn } from "./AnimateIn";
 export function Hero() {
   const whatsappLink = "https://wa.me/917276011304?text=GCP-CLOUD199, How i can get this....";
   return (
-    <section className="relative w-full overflow-hidden bg-secondary">
+    <section className="relative w-full overflow-hidden bg-blue-100 dark:bg-blue-900/20">
       <CloudVisuals />
       <div className="container relative mx-auto px-4 py-24 text-center sm:py-32">
         <AnimateIn>
